@@ -16,12 +16,12 @@ const Home = () => {
         <div className="relative">
           <Hero />
 
-          <div className="relative z-30 translate-y-40">
+          <div className="relative z-30 -translate-y-20">
             <HeroBottom />
           </div>
         </div>
 
-        <div className="mt-20">
+        <div className="-mt-40">
           <About />
         </div>
         <Services />
