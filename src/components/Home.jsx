@@ -1,12 +1,12 @@
 
 import { NavigationProvider } from "../Navigationcontext";
-import Hero from "../components/Hero";
-import HeroBottom from "../components/HeroBottom";
-import About from "../components/About";
-import FeaturedProjects from "../components/FeaturedProjects";
-import Process from "../components/Process";
+import Hero from "./Hero";
+import HeroBottom from "./Herobottom"
+import About from "./About";
+import FeaturedProjects from "./FeaturedProjects";
+import Process from "./Process";
 import Services from "./Services";
-import Contact from "../components/Contact";
+import Contact from "./Contact";
 import Footer from "./Footer";
 
 const Home = () => {
