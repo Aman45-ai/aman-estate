@@ -1,6 +1,6 @@
 import { ArrowRight, Play } from "lucide-react";
 import Navbar from "../layout/Navbar";
-import heroImage from "../assets/heroImage.png";
+import heroImage from "../assets/heroImage.webp";
 import Sidebar from "../layout/Sidebar";
 
 const Hero = () => {
